@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+psycopg2-binary
+apscheduler
+python-dotenv
+loguru
+jinja2
+aiofiles
+requests
+email-validator
+python-multipart
